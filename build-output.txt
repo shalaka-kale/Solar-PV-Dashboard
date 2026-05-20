@@ -1,0 +1,14 @@
+﻿
+> solar-pv-dashboard@0.0.0 build
+> tsc -b && vite build
+
+[36mvite v8.0.13 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...Ô£ô 45 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB Ôöé gzip:  0.30 kB
+dist/assets/index-C4ilE-p1.css   10.47 kB Ôöé gzip:  2.95 kB
+dist/assets/index-D8_hCgSS.js   251.76 kB Ôöé gzip: 76.12 kB
+
+[32mÔ£ô built in 185ms[39m

@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+.sun {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #fff9c3 0%, #facc15 40%, #f59e0b 100%);
+  position: relative;
+  overflow: visible;
+}
+
+.sun::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.92), transparent 55%);
+}
+
+.sun-core {
+  width: 52%;
+  height: 52%;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 45% 45%, rgba(255, 255, 255, 0.96), rgba(252, 211, 77, 0.92) 35%, rgba(234, 88, 12, 0.45) 95%);
+  position: relative;
+  z-index: 1;
+}
+
+.sun-ray {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 24px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.95), rgba(251, 146, 60, 0.45));
+  transform-origin: center 130%;
+}
+
+.sun-ray-1 { transform: translate(-50%, -115%) rotate(0deg); }
+.sun-ray-2 { transform: translate(-50%, -115%) rotate(60deg); }
+.sun-ray-3 { transform: translate(-50%, -115%) rotate(120deg); }
+.sun-ray-4 { transform: translate(-50%, -115%) rotate(180deg); }
+.sun-ray-5 { transform: translate(-50%, -115%) rotate(240deg); }
+.sun-ray-6 { transform: translate(-50%, -115%) rotate(300deg); }
+
+.solar-panel {
+  background: radial-gradient(circle at top, #0f172a 0%, #020617 45%, #0f172a 100%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  position: relative;
+}
+
+.solar-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 100% 22px, 18px 100%;
+  opacity: 0.85;
+}
+
+.solar-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.12), transparent 40%);
+}
+
+.house {
+  position: relative;
+}
+
+.house-roof {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(180deg, #0f172a 0%, #111827 40%, #0f172a 100%);
+  clip-path: polygon(50% 0%, 92% 35%, 92% 70%, 100% 74%, 100% 100%, 0 100%, 0 74%, 8% 70%);
+  box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.08), 0 24px 55px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+
+.house-roof::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 22%, rgba(255, 255, 255, 0.12), transparent 45%);
+}
+
+.house-roof-peak {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 55%);
+  clip-path: polygon(50% 0%, 92% 35%, 92% 100%, 8% 100%, 8% 35%);
+}
+
+.house-chimney {
+  z-index: 2;
+}
+
+.house-panel-grid {
+  z-index: 2;
+}
+
+.house-panel {
+  width: 34px;
+  height: 48px;
+  border-radius: 0.55rem;
+  background: linear-gradient(180deg, #152a41 0%, #09101b 55%, #111827 100%);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.house-panel::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 100% 14px, 10px 100%;
+  opacity: 0.92;
+}
+
+.house-body {
+  position: relative;
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 1.75rem;
+  padding: 1.5rem 1.5rem 1rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.1);
+}
+
+.house-body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), transparent 88%);
+  pointer-events: none;
+}
+
+.house-windows {
+  gap: 0.85rem;
+}
+
+.house-window {
+  width: 46px;
+  height: 44px;
+  border-radius: 0.85rem;
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.house-door {
+  width: 56px;
+  height: 86px;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, #334155 0%, #0f172a 100%);
+  border: 2px solid #111827;
+  box-shadow: inset 0 10px 16px rgba(255, 255, 255, 0.05), 0 10px 25px rgba(15, 23, 42, 0.18);
+  position: relative;
+}
+
+.house-door::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 18px;
+  width: 8px;
+  height: 18px;
+  background: rgba(251, 191, 36, 0.95);
+  border-radius: 9999px;
+  transform: translateX(-50%);
+}
+
+.house-grass {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 12px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 0, #bef264 0%, rgba(190, 242, 100, 0.7) 45%, transparent 100%);
+}
